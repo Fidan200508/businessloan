@@ -116,4 +116,3 @@ def save_to_json(new_data):
     # Write back to the file
     with open(DATA_FILE, "w") as file:
         json.dump(data_list, file, indent=4)
-print("Hello")
